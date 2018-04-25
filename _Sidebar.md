@@ -1,4 +1,4 @@
 # Overview
-[[Feature]]
+[[Features]]
 
 [[Commit-Logs]]

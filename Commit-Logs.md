@@ -1,5 +1,5 @@
 ## 05/05/18
-#### CommitVer F: `f841be15cf6823507385fbc8dd825e521d0628a0`
+#### CommitVer F: [`f841be15cf6823507385fbc8dd825e521d0628a0`](https://github.com/Infinite-Zest001/Project4StartupCode/commit/f841be15cf6823507385fbc8dd825e521d0628a0)
 
 ***
 **_Features:_**
@@ -13,8 +13,18 @@
 
 ***
 
+#### CommitVer F: [`508072c90794bef92a62a1eac2fd02b170726262`](https://github.com/Infinite-Zest001/Project4StartupCode/commit/508072c90794bef92a62a1eac2fd02b170726262)
+**_Features:_**
+  - Implemented Exit Button
+
+**_Things that will be approached in the next push:_**
+  - Next Level button needs to reinitialize prexisting frames from FrameContainer
+
+***
+
 #### CommitVer
 -TBD
+
 ***
 
 ## 05/06/18

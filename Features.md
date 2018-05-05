@@ -1,2 +1,2 @@
 ### Game Features
-**Note:** *Game Features are only added to stable builds.*
+**Note:** *Game Features page will only be added here if commit is a stable build.*

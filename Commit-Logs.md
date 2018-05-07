@@ -22,9 +22,29 @@
 
 ***
 
-#### CommitVer
--TBD
+#### CommitVer F: [f7d41c17af5b9c39b982bb81df5c7959f3f43862`](https://github.com/Infinite-Zest001/Project4StartupCode/commit/a78cc72ca0187eb9e100c8ce18a4fb441dae9084)
+**_Milestone:_**
+  - Section 2.1 from [Project Requirement Checklist](https://github.com/Infinite-Zest001/Project4StartupCode/issues/1) is complete
+
+**_Features:_**
+  - Replay-ability fully implemented to Treasure Hunt Game
+
+**_Things that will be approached in the next push:_**
+  - All the stuff featured in 2.2 of [Project Requirement Checklist](https://github.com/Infinite-Zest001/Project4StartupCode/issues/1)
+***
+
+## 05/07/18
+#### CommitVer F: ['a78cc72ca0187eb9e100c8ce18a4fb441dae9084'](https://github.com/Infinite-Zest001/Project4StartupCode/commit/a78cc72ca0187eb9e100c8ce18a4fb441dae9084)
+**_Features:_**
+  - Added a fxml stylesheet for the ui settings frame
+
+**_Things that will be approached in the next push:_**
+  - The settings frame must be implemented 
+    - Understand guidelines for fxml
+
 
 ***
 
-## 05/06/18
+#### CommitVer TBD
+
+***

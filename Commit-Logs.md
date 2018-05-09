@@ -55,4 +55,15 @@
 
 ***
 
+#### CommitVer F: ['9823119a05f278835b7cdaa0b1b0114f94ce539e'](https://github.com/Infinite-Zest001/PersonalProject4/commit/9823119a05f278835b7cdaa0b1b0114f94ce539e)
+**_Features:_**
+   - Continuing the modifying of fxml stylesheet and added Settings Frame Controller class and the build process didn't have any issues. The settings button however is still broken. A fix will be implemented soon.
+
+**_Things that will be approached in the next push:_**
+   - Fix up the settings ui to have it working next push 
+
+***
+
 #### CommitVer F: TBD
+
+

@@ -45,6 +45,14 @@
 
 ***
 
-#### CommitVer TBD
+## 05/09/18
+#### CommitVer F: ['e17f20501c5a26c36350951db7059fc393c9687a'](https://github.com/Infinite-Zest001/Project4StartupCode/commit/e17f20501c5a26c36350951db7059fc393c9687a)
+**_Features:_**
+   - Modified fxml stylesheet and added Settings Frame Controller class
+
+**_Things that will be approached in the next push:_**
+   - Fix up the settings ui to have it working next push 
 
 ***
+
+#### CommitVer F: TBD
